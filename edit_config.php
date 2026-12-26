@@ -3,7 +3,7 @@ require 'memory.php';
 require 'header.inc';
 check_auth($_SERVER['PHP_SELF']); // checks for required access
 // Not shown in the list, in the form or in the admin log
-$hide_values = array("db_username", "db_password", "passphrase", "smtp_login", "smtp_pass");
+$hide_values = array("db_username", "db_password", "passphrase", "smtp_login", "smtp_pass", "inter_pass", "rates_pass");
 EchoHead(100);
 if ($POST_saveedit != "") {
 	if (edit_config($POST_edit, $POST_new_value) === false) {

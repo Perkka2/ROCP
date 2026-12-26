@@ -809,3 +809,45 @@ font-size: 13px;
 .accountNote {
 	padding: 6px 12px;
 }
+
+/* Server Manager: the orders two by two, the state of a zone as a coloured dot, and warnings */
+.orderPair {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 -9px;
+}
+.orderPair .homeSection {
+	flex: 1 1 calc(50% - 18px);
+	box-sizing: border-box;
+	min-width: 280px;
+	margin: 0 9px 14px;
+}
+.orderLog .newsMessage {
+	word-break: break-word;
+}
+.statusDot {
+	display: inline-block;
+	width: 9px;
+	height: 9px;
+	margin-right: 6px;
+	border-radius: 50%;
+	background: #3fae49;
+}
+.statusDot.slow {
+	background: #e0a020;
+}
+.statusDot.offline {
+	background: #d23b3b;
+}
+.noticeBox {
+	margin: 6px 0 12px;
+	padding: 9px 12px;
+	border-left: 4px solid #d23b3b;
+	background: rgba(210, 59, 59, .16);
+	font-size: 12px;
+}
+input.dangerButton:not([disabled]) {
+	border-color: #a32020 !important;
+	background: #a32020 !important;
+	color: #fff !important;
+}

@@ -1,3 +1,8 @@
+5.10.0 - December 26th, 2026 [Perkka]
+
+Server Manager: a new admin tool (Aegis only) that does what Gravity's Server Manager does, over the inter server's manager port: the state of every zone (online, players, ping, loops per second), a message to everyone, the experience, death and drop rates, reloading a guild or its alliances from the database, and shutting down all zones (players are disconnected and nobody gets in until the zone programs are restarted). Every order is in the admin log.
+It is off until the inter server is set up in Edit Config: inter_ip, inter_port, inter_login and inter_pass (the line in the inter server's passwd.txt), and rates_login and rates_pass for the rates (its ServerExpInfoMgr.lua; the highest and lowest rates in that file have no effect, the inter server has its own). inter_charset is the character set of the game client, for messages with other letters than A-Z.
+
 5.9.1 - December 26th, 2026 [Perkka]
 
 Edit Config: passwords are no longer written to the admin log when they are changed, and the email login and password are no longer shown in the form.

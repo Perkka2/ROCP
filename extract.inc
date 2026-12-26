@@ -9,7 +9,14 @@ $config_defaults = array(
 	'smtp_secure' => '',
 	'smtp_verify_cert' => '1',
 	'real_ip_header' => '',
-	'trusted_proxy' => ''
+	'trusted_proxy' => '',
+	'inter_ip' => '',
+	'inter_port' => '',
+	'inter_login' => '',
+	'inter_pass' => '',
+	'inter_charset' => '',
+	'rates_login' => '',
+	'rates_pass' => ''
 );
 $CONFIG += $config_defaults;
 extract($CONFIG, EXTR_PREFIX_ALL, "CONFIG");

@@ -59,6 +59,7 @@ $lang = array(
 	'rebuild_mobs.php' => "Rebuild Mob Database",
 	'class_pictures.php' => "Class Pictures",
 	'item_pictures.php' => "Item Pictures",
+	'server_manager.php' => "Server Manager",
 	'cash_points.php' => "Cash Points",
 	'account_mail.php' => "Account Mail",
 	'privileges.php' => "Privileges",

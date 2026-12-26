@@ -1021,6 +1021,9 @@ DEFINE('CASH_TOTALS', "SELECT COUNT(*), ISNULL(SUM(CAST(Cash AS bigint)), 0), IS
 FROM $cashshop.TwCash WHERE Cash > 0 OR FreeCash > 0");
 DEFINE('CASH_LOG', "SELECT TOP 20 [Date], [User], Action FROM $cp.admin_log WHERE Action LIKE 'Cash points %%' ORDER BY action_id DESC");
 
+// server_manager.php: the orders given there
+DEFINE('MANAGER_LOG', "SELECT TOP 10 [Date], [User], Action FROM $cp.admin_log WHERE Action LIKE 'Server manager: %%' ORDER BY action_id DESC");
+
 // account_mail.php: RoDEX mail to an account, which all its characters see (the item by ID and count, the zeny)
 // "every account" is every account with a character; one account gets it either way
 DEFINE('MAIL_ACCOUNT_COUNT', "SELECT COUNT(*) FROM $login.login WHERE EXISTS (SELECT 1 FROM $char.charinfo WHERE $char.charinfo.AID = $login.login.AID)");
