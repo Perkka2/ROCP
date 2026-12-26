@@ -2,6 +2,8 @@
 require 'memory.php';
 require 'header.inc';
 check_auth($_SERVER['PHP_SELF']); // checks for required access
+// Not shown in the list, in the form or in the admin log
+$hide_values = array("db_username", "db_password", "passphrase", "smtp_login", "smtp_pass");
 EchoHead(100);
 if ($POST_saveedit != "") {
 	if (edit_config($POST_edit, $POST_new_value) === false) {
@@ -13,6 +15,9 @@ if ($POST_saveedit != "") {
 	$CONFIG += $config_defaults; // settings an older config.php does not have yet
 	if ($POST_edit == "server_rules") {
 		$edit_message = "Changed \$CONFIG['$POST_edit'] to $POST_new_value";
+	}
+	elseif (in_array($POST_edit, $hide_values)) {
+		$edit_message = "Changed \$CONFIG['$POST_edit']";
 	}
 	else {
 		$edit_message = "Changed \$CONFIG['$POST_edit'] to " . htmlspecialchars($CONFIG[$POST_edit]);
@@ -38,7 +43,6 @@ if (!$GET_edit) {
 	";
 	$config_num_index = 0;
 	foreach ($CONFIG as $config_index => $config_value) {
-		$hide_values = array("db_username", "db_password", "passphrase", "smtp_login", "smtp_pass");
 		if (is_bool($config_value)) {
 			if ($config_value == true) {
 				$config_value = "True";
@@ -77,7 +81,7 @@ else {
 	$config_num_index = 0;
 	foreach ($CONFIG as $config_index => $config_value) {
 		if ($config_index == $GET_edit) {
-			if ($config_index == "db_username" or $config_index == "db_password" or $config_index == "passphrase") {
+			if (in_array($config_index, $hide_values)) {
 				$form_object = "password";
 				$config_value = "";
 			}
