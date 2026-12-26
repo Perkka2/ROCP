@@ -156,7 +156,7 @@ foreach ($errors as $error_text) {
 	echo "<div class=\"noticeBox\">" . html_escape($error_text) . "</div>";
 }
 if (!$is_set_up) {
-	echo "<div class=\"noticeBox\">The inter server is not set up. Fill in inter_ip, inter_port, inter_login and inter_pass in
+	echo "<div class=\"noticeBox\">The inter server is not set up. Fill in inter_port, inter_login and inter_pass in
 		<a href=\"edit_config.php\">Edit Config</a>. The port is the one in the inter server's settings, the login is the line in its passwd.txt.</div>";
 }
 elseif (!$known && $action == "") {

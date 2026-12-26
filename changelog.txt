@@ -1,3 +1,7 @@
+5.11.0 - December 26th, 2026 [Perkka]
+
+Server Manager: an empty inter_ip in Edit Config now disables the page and hides it from the admin menu. Fill in the IP to turn it on. The description of inter_ip says so.
+
 5.10.0 - December 26th, 2026 [Perkka]
 
 Server Manager: a new admin tool (Aegis only) that does what Gravity's Server Manager does, over the inter server's manager port: the state of every zone (online, players, ping, loops per second), a message to everyone, the experience, death and drop rates, reloading a guild or its alliances from the database, and shutting down all zones (players are disconnected and nobody gets in until the zone programs are restarted). Every order is in the admin log.

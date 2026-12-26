@@ -77,7 +77,7 @@ $CONFIG['smtp_secure'] 		=			'';			// SMTP Encryption ('' = plain, 'ssl' = impli
 $CONFIG['smtp_verify_cert'] 	=			'1';			// Verify SMTP TLS certificate (1 = verify, 0 = allow self-signed)
 $CONFIG['real_ip_header'] 		=			'';			// Header with the real visitor IP (blank = use direct connection IP)
 $CONFIG['trusted_proxy'] 		=			'';			// Comma-separated IPs/CIDRs allowed to supply that header (blank = trust none)
-$CONFIG['inter_ip'] 			=			'';			// Inter server IP for the Server Manager (blank = off, Aegis Only)
+$CONFIG['inter_ip'] 			=			'';			// Inter server IP for the Server Manager (empty IP disables the Server Manager, Aegis Only)
 $CONFIG['inter_port'] 			=			'';			// Inter server manager port
 $CONFIG['inter_login'] 			=			'';			// Manager ID (passwd.txt of the inter server)
 $CONFIG['inter_pass'] 			=			'';			// Manager password (passwd.txt of the inter server)
